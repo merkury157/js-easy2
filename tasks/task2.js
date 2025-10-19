@@ -2,7 +2,21 @@
 //  при цьому пропускаючи всі цифри.
 
 function reverseWithoutNumbers(str) {
-  // Ваш код тут
+  let result = "";
+
+  
+  for (let i = str.length - 1; i >= 0; i--) {
+    let ch = str[i];
+
+  
+    if (ch >= '0' && ch <= '9') {
+      continue; 
+    }
+
+    result += ch; 
+  }
+
+  return result;
 }
 
 console.log(reverseWithoutNumbers("hello123world456")); // Виведе: "dlrowolleh"
